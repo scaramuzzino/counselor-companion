@@ -1,0 +1,30 @@
+# Risorsa VERSION-INFO per l'eseguibile Windows (PyInstaller --version-file).
+# Un .exe PyInstaller SENZA metadati di versione fa scattare molti falsi positivi antivirus/SmartScreen:
+# qui diamo CompanyName/ProductName/FileDescription/versione reali per ridurli (NON sostituisce la firma).
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 1, 22, 0),
+    prodvers=(1, 1, 22, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable('040904B0', [
+        StringStruct('CompanyName', 'The Faceless Council'),
+        StringStruct('FileDescription', 'Counselor Companion - sincronizza i dati dell addon di WoW col sito'),
+        StringStruct('FileVersion', '1.1.22.0'),
+        StringStruct('InternalName', 'counselor-companion'),
+        StringStruct('LegalCopyright', 'The Faceless Council'),
+        StringStruct('OriginalFilename', 'counselor-companion.exe'),
+        StringStruct('ProductName', 'Counselor Companion'),
+        StringStruct('ProductVersion', '1.1.22.0')
+      ])
+    ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)
